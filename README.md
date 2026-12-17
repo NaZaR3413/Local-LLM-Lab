@@ -1,0 +1,34 @@
+# Local LLM Lab
+
+Local LLM Lab is a place to find out which language models work well on everyday hardware. Each experiment asks a question, describes how to test it, and keeps the evidence alongside the method.
+
+**Project status** — Planning and documentation. The repository defines where future work belongs. No models have been registered, no experiments have been run and there is no runnable software yet.
+
+## Start here
+
+- **Understand the design.** Read [How we test a local model](docs/architecture/model-testing.md) for the candidate models, first comparisons and recording workflow.
+- **Start an experiment.** Define a question in [experiments](experiments/README.md), then choose the [hardware](hardware/README.md) and [measurement method](benchmarks/README.md).
+- **Add a model.** Follow the [catalog instructions](models/README.md) when testing a new variant.
+
+## Where things belong
+
+| Folder | What belongs here |
+| --- | --- |
+| [experiments](experiments/README.md) | Research questions, procedures, findings and the original records of each run |
+| [models](models/README.md) | Model identities, exact variants, source references and experiment histories |
+| [benchmarks](benchmarks/README.md) | Reusable tasks, datasets and scoring rules |
+| [hardware](hardware/README.md) | Reproducible descriptions of the machines used in runs |
+| [docs](docs/README.md) | Concepts, guides, architecture and design decisions |
+| [src](src/README.md) | Reusable Python code for the lab |
+| [scripts](scripts/README.md) | Maintenance tools, including the planned index generator |
+| [tests](tests/README.md) | Automated checks for the lab's own software |
+
+## How the records fit together
+
+A run connects one model variant, one hardware profile and one experiment. Store each run once in the experiment's `results/` folder. Link to those records from the model's history so readers can browse the same evidence from either direction.
+
+Keep model weights, private prompts, credentials and unreviewed logs outside this public repository. Review data before publishing it.
+
+## License
+
+Project code is covered by the [MIT license](LICENSE). Check the terms for each third-party model and dataset separately.
