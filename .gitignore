@@ -1,0 +1,61 @@
+# Python environments, caches and build output
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local editor and operating system files
+.idea/
+.vscode/
+.vs/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+credentials.json
+token.json
+*.pem
+*.key
+
+# Model downloads and runtime caches. Keep model.yaml and READMEs in Git.
+.ollama/
+.cache/
+weights/
+*.gguf
+*.ggml
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.bin
+/models/**/blobs/
+/models/**/*.zip
+/models/**/*.tar*
+
+# Local runs and diagnostics. Reviewed experiment results belong in Git.
+/.local/
+/runs/
+logs/
+*.log
+*.log.*
+*.tmp
+*.temp
+*.part
