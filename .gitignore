@@ -24,6 +24,9 @@ dist/
 Thumbs.db
 Desktop.ini
 
+# Local learning plans and study notes
+/docs/education/
+
 # Local configuration and credentials
 .env
 .env.*
