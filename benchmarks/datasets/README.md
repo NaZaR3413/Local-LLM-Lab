@@ -6,4 +6,6 @@ For each dataset, describe the task, source, usage rights, fields, known limitat
 
 A starting example could be a balanced set of synthetic feature descriptions and bug fixes. For large or restricted datasets, document the source and retrieval steps and keep the data outside Git.
 
+- [RAM and SSD v1](ram-and-ssd/README.md) supplies a single user message for response timing.
+
 [Benchmarks](../README.md) · [Suites](../suites/README.md)
