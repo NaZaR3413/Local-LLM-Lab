@@ -6,4 +6,6 @@ Document the suite ID and version, [dataset](../datasets/README.md), prompt form
 
 Keep the measurement procedure here and the question being investigated in the [experiment](../../experiments/README.md). When a scoring change affects comparability, give it a new version.
 
+- [Local response timing v1](local-response/README.md) measures time to first text, total request time and decode speed.
+
 [Benchmarks](../README.md)

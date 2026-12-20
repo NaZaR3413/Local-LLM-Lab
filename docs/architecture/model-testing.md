@@ -16,18 +16,18 @@ An experiment can compare several models. One model can appear in many experimen
 
 ## 1. Choose a candidate
 
-Keep suggestions here until work on that variant begins. These are starting options for a laptop with 8 GB of RAM. Verify the runtime tag, quantization and artifact digest when downloading. Hardware fit and response quality remain open questions.
+The [first trial](../../experiments/001-inference-speed/README.md) uses a local GGUF file through `llama-cpp-python`. The other candidates are suggestions for an 8 GB laptop. Their catalog tags are examples. Select and verify an exact artifact before comparing any variant.
 
-| Candidate | Suggested Ollama tag | Why try it? |
+| Candidate | Artifact or reference | Why try it? |
 | --- | --- | --- |
-| SmolLM2 135M Instruct | [smollm2:135m-instruct-q4_K_M](https://ollama.com/library/smollm2:135m-instruct-q4_K_M) | Check that a small model loads, answers a short prompt and unloads. |
+| SmolLM2 135M Instruct | [Q4_K_M GGUF](../../models/smollm2/135m-instruct-q4-k-m/model.yaml) | Check that a small model loads, answers a short prompt and unloads. |
 | SmolLM2 360M Instruct | [smollm2:360m-instruct-q4_K_M](https://ollama.com/library/smollm2:360m-instruct-q4_K_M) | Change parameter count within the same family while keeping Q4_K_M quantization. |
 | Qwen2.5 0.5B Instruct | [qwen2.5:0.5b](https://ollama.com/library/qwen2.5:0.5b) | Try a second family on the same tasks. Differences may reflect both model size and training. |
 
 ## 2. Register a variant when testing starts
 
 1. Choose a stable ID that includes family, parameter count, tuning and quantization. For example, `smollm2-135m-instruct-q4-k-m` identifies a particular variant. Give a different quantization its own ID.
-2. Follow the [catalog instructions](../../models/README.md#adding-a-model). Record the exact runtime tag, source, license and model details in `models/<family>/<variant>/model.yaml`. Keep setup notes and a history section in the adjacent README.
+2. Follow the [catalog instructions](../../models/README.md#adding-a-model). Record the exact revision and filename or runtime tag, source, license and model details in `models/<family>/<variant>/model.yaml`. Keep setup notes and a history section in the adjacent README.
 3. Store the weights in the runtime's local storage. Record the digest of the installed artifact on every run. A provider can change what a tag points to over time.
 4. On the target machine, send a short prompt and check that the model responds and unloads. Record any problems before comparing performance. A successful response only establishes that the setup works.
 
@@ -42,7 +42,7 @@ For an initial comparison, run one model at a time on the same machine. Keep the
 Use a prompt that invites a paragraph so generation lasts long enough to measure. Start with the model unloaded. Time the first request separately, then make at least three requests with the model still loaded. Unload it before switching variants.
 
 - Record model load time, elapsed time to the first nonempty streamed text, and total request time in milliseconds. Leave first-token latency unavailable if the client did not stream the response.
-- Calculate generation speed as output tokens divided by generation time in seconds. Preserve both inputs. If the duration is missing or zero, mark the rate unavailable.
+- Define the rate in the suite and preserve both inputs. For [local response timing](../../benchmarks/suites/local-response/README.md), divide single-token decode evaluations by decode time in seconds. If the duration is missing or zero, mark the rate unavailable.
 - Compare median warm latency and generation speed. Report the initial request separately. Note failures and truncated answers.
 
 ### Second question · How much memory remains available?

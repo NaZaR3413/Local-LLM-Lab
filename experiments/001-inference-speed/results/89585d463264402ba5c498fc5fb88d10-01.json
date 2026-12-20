@@ -1,0 +1,51 @@
+{
+  "experiment_id": "001-inference-speed",
+  "comparison_id": "89585d463264402ba5c498fc5fb88d10",
+  "git_head": "5f26bcb5fdb79a1f1b2990d4b121722c2d145d2618cf4c08b463ad0b60641876",
+  "runner_sha256": "4026dfa00ebb13f468a2b16b779ac3dfe991d1a9995e0e5227d8943e0387d42f",
+  "model_id": "smollm2-135m-instruct-q4-k-m",
+  "model_sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+  "hardware_id": "machine-01",
+  "python": "3.12.1",
+  "llama_cpp_python": "0.3.19",
+  "suite": "local-response-v1",
+  "dataset": {
+    "id": "ram-and-ssd",
+    "version": 1,
+    "messages": [
+      {
+        "role": "user",
+        "content": "In two sentences, explain why a laptop needs both RAM and an SSD."
+      }
+    ]
+  },
+  "engine": {
+    "n_ctx": 1024,
+    "n_threads": 4,
+    "n_threads_batch": 4,
+    "n_gpu_layers": 0
+  },
+  "request": {
+    "max_tokens": 96,
+    "seed": 42,
+    "temperature": 0.0,
+    "stream": true
+  },
+  "reuse_prompt_prefix": false,
+  "run_id": "89585d463264402ba5c498fc5fb88d10-01",
+  "phase": "first",
+  "timestamp_utc": "2026-12-20T06:17:01.983781+00:00",
+  "available_ram_mib": 765.6,
+  "plugged_in": true,
+  "load_ms": 165.057,
+  "first_text_ms": 148.312,
+  "total_ms": 804.989,
+  "text": "A laptop needs both RAM and an SSD because it requires a sufficient amount of RAM to handle the multitasking and data-intensive tasks that come with running multiple applications simultaneously. The SSD provides a faster and more reliable storage option, allowing the laptop to run multiple applications without lagging or freezing.",
+  "finish_reason": "stop",
+  "prompt_tokens": 45,
+  "prompt_ms": 147.27700000000002,
+  "decode_steps": 58,
+  "decode_ms": 635.516,
+  "decode_tokens_per_s": 91.26,
+  "status": "ok"
+}

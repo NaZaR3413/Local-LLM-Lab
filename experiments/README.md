@@ -2,7 +2,9 @@
 
 An experiment asks one question. Its directory keeps the reasoning, the procedure and the original run records together. A [benchmark](../benchmarks/README.md) provides a repeatable way to measure something across experiments.
 
-No experiments have started yet. The [testing design](../docs/architecture/model-testing.md#3-design-the-comparison) describes the first proposed comparisons and the measurements to collect.
+- [001 · Inference speed](001-inference-speed/README.md) measures the wait for the first reply and three repeats on a laptop CPU.
+
+See the [testing design](../docs/architecture/model-testing.md#3-design-the-comparison) for the proposed follow-up comparisons.
 
 ## Adding an experiment
 

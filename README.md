@@ -2,7 +2,7 @@
 
 Local LLM Lab is a place to find out which language models work well on everyday hardware. Each experiment asks a question, describes how to test it, and keeps the evidence alongside the method.
 
-**Project status** — Planning and documentation. The repository defines where future work belongs. No models have been registered, no experiments have been run and there is no runnable software yet.
+**First trial** — [Run SmolLM2 on a laptop CPU](experiments/001-inference-speed/README.md) and inspect four recorded replies. Python loads a local GGUF file through `llama-cpp-python`. Once the dependencies and weights are on disk, inference works offline.
 
 ## Start here
 
