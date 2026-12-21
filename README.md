@@ -7,7 +7,7 @@ Local LLM Lab is a place to find out which language models work well on everyday
 ## Start here
 
 - **Understand the design.** Read [How we test a local model](docs/architecture/model-testing.md) for the candidate models, first comparisons and recording workflow.
-- **Start an experiment.** Define a question in [experiments](experiments/README.md), then choose the [hardware](hardware/README.md) and [measurement method](benchmarks/README.md).
+- **Follow the [experiment roadmap](experiments/README.md#experiment-roadmap).** Next, test whether SmolLM2 can [classify software changes](experiments/002-task-accuracy/README.md). Compare prompts before deciding which models merit fine-tuning.
 - **Add a model.** Follow the [catalog instructions](models/README.md) when testing a new variant.
 
 ## Where things belong
