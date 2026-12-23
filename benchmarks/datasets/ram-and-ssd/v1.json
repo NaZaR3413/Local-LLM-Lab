@@ -1,0 +1,10 @@
+{
+  "id": "ram-and-ssd",
+  "version": 1,
+  "messages": [
+    {
+      "role": "user",
+      "content": "In two sentences, explain why a laptop needs both RAM and an SSD."
+    }
+  ]
+}

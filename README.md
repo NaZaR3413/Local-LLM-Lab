@@ -2,12 +2,12 @@
 
 Local LLM Lab is a place to find out which language models work well on everyday hardware. Each experiment asks a question, describes how to test it, and keeps the evidence alongside the method.
 
-**Project status** — Planning and documentation. The repository defines where future work belongs. No models have been registered, no experiments have been run and there is no runnable software yet.
+**First trial** — [Run SmolLM2 on a laptop CPU](experiments/001-inference-speed/README.md) and inspect four recorded replies. Python loads a local GGUF file through `llama-cpp-python`. Once the dependencies and weights are on disk, inference works offline.
 
 ## Start here
 
 - **Understand the design.** Read [How we test a local model](docs/architecture/model-testing.md) for the candidate models, first comparisons and recording workflow.
-- **Start an experiment.** Define a question in [experiments](experiments/README.md), then choose the [hardware](hardware/README.md) and [measurement method](benchmarks/README.md).
+- **Follow the [experiment roadmap](experiments/README.md#experiment-roadmap).** [Inspect ten classification attempts](experiments/002-task-accuracy/README.md) and see why the next comparison will test examples in the prompt.
 - **Add a model.** Follow the [catalog instructions](models/README.md) when testing a new variant.
 
 ## Where things belong
