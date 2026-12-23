@@ -1,0 +1,42 @@
+[
+  {
+    "id": "change-01",
+    "description": "Calendar users can schedule an event for the last Friday of every month."
+  },
+  {
+    "id": "change-02",
+    "description": "An exact filename search now finds files that were missing from results because their names contained spaces."
+  },
+  {
+    "id": "change-03",
+    "description": "Editing a delivery address no longer causes checkout to charge shipping twice."
+  },
+  {
+    "id": "change-04",
+    "description": "Readers can now attach private notes to highlighted passages in a book."
+  },
+  {
+    "id": "change-05",
+    "description": "Keep a paused timer stopped when the screen locks instead of restarting the countdown."
+  },
+  {
+    "id": "change-06",
+    "description": "Allow people to filter file search results by size."
+  },
+  {
+    "id": "change-07",
+    "description": "Restore the saved reading position for books that incorrectly reopened on page one."
+  },
+  {
+    "id": "change-08",
+    "description": "At checkout, shoppers can split a payment between two cards."
+  },
+  {
+    "id": "change-09",
+    "description": "Introduce a separate alarm sound setting for each timer preset."
+  },
+  {
+    "id": "change-10",
+    "description": "Moving a calendar event to a different day no longer leaves a duplicate on the original date."
+  }
+]

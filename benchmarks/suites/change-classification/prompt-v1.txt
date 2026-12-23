@@ -1,0 +1,4 @@
+Classify the software change. Use feat for a new capability and fix for a correction to existing behavior.
+Reply with exactly one label, feat or fix.
+
+Change: {description}
