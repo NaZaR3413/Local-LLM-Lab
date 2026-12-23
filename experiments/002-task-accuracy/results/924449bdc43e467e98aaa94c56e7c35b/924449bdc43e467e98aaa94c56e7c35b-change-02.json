@@ -1,0 +1,35 @@
+{
+  "experiment_id": "002-task-accuracy",
+  "comparison_id": "924449bdc43e467e98aaa94c56e7c35b",
+  "git_head": "bfd7915338e0ad93b3015ca9654eeec486d773d9f8977ff3370e085fb39c69fd",
+  "runner_sha256": "1bada3997d56fc9e9e4e6c5cd167a0ac720e546841060be0d20df8d40985b2c1",
+  "model_id": "smollm2-135m-instruct-q4-k-m",
+  "model_sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+  "hardware_id": "machine-01",
+  "python": "3.12.1",
+  "llama_cpp_python": "0.3.19",
+  "dataset": "software-changes-v1",
+  "dataset_sha256": "65e6b9b01d9141293845e4255ed4cfd985651602a9ff9f7a54f09fffb9cc1352",
+  "suite": "change-classification-v1",
+  "prompt_template": "Classify the software change. Use feat for a new capability and fix for a correction to existing behavior.\nReply with exactly one label, feat or fix.\n\nChange: {description}",
+  "engine": {
+    "n_ctx": 1024,
+    "n_threads": 4,
+    "n_threads_batch": 4,
+    "n_gpu_layers": 0
+  },
+  "request": {
+    "max_tokens": 16,
+    "seed": 42,
+    "temperature": 0.0,
+    "stream": true
+  },
+  "reuse_prompt_prefix": false,
+  "case_id": "change-02",
+  "run_id": "924449bdc43e467e98aaa94c56e7c35b-change-02",
+  "timestamp_utc": "2026-12-21T05:07:59.825979+00:00",
+  "text": "Change: An exact filename search now finds files that were missing from results because their",
+  "finish_reason": "length",
+  "status": "ok",
+  "total_ms": 428.062
+}

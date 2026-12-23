@@ -4,7 +4,7 @@ An experiment asks one question. Its directory keeps the reasoning, the procedur
 
 ## Experiment roadmap
 
-**Next up — [002 · Task accuracy](002-task-accuracy/README.md).** Can [SmolLM2 135M Instruct](../models/smollm2/135m-instruct-q4-k-m/README.md) tell a new feature from a bug fix? The first speed trial recorded four replies. We have yet to score the model on a fixed set of changes.
+**Next up — 003 · Prompt engineering.** In the [first classification trial](002-task-accuracy/README.md), SmolLM2 returned one usable label in ten attempts. Will adding two examples improve both format and accuracy?
 
 ### Compare models on the same laptop
 
@@ -13,8 +13,8 @@ Use these questions for each candidate that runs on the target hardware. The num
 | Experiment | What we want to learn | Measure | Status |
 | --- | --- | --- | --- |
 | [001 · Inference speed](001-inference-speed/README.md) | How long do we wait for an answer? | Time one load, then measure first text, total latency and decode tokens/s for the first request and three repeats | SmolLM2 trial recorded |
-| [002 · Task accuracy](002-task-accuracy/README.md) | Can the model label a change as `feat` or `fix` with instructions alone? | Correct labels out of ten, invalid replies and failed requests | Next |
-| 003 · Prompt engineering | Do examples help the same model follow the instructions? | Change in accuracy, invalid replies and latency on the same cases with and without examples | Planned |
+| [002 · Task accuracy](002-task-accuracy/README.md) | Can the model label a change as `feat` or `fix` with instructions alone? | Correct labels out of ten, invalid replies and failed requests | SmolLM2 trial recorded |
+| 003 · Prompt engineering | Do examples help the same model follow the instructions? | Change in accuracy, invalid replies and latency on the same cases with and without examples | Next |
 | [007 · Memory usage](../docs/architecture/model-testing.md#memory-usage) | How much RAM remains for other work? | Lowest available system RAM and peak process memory in MiB during loading and generation, plus recovery after unloading | Planned |
 
 ### Go further with selected models

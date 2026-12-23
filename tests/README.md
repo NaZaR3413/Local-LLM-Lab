@@ -22,4 +22,8 @@ $env:LAB_TEST_MODEL = (Resolve-Path '.local/weights/SmolLM2-135M-Instruct-Q4_K_M
 Remove-Item Env:LAB_TEST_MODEL
 ```
 
+## Task accuracy
+
+The default test command also checks the [classification trial](../experiments/002-task-accuracy/README.md). These checks cover balance, case IDs, prompt construction, scoring, failed requests, offline replay and rejection of incorrect weights. To confirm the actual baseline without generating new replies, [score the saved comparison](../experiments/002-task-accuracy/README.md#how-to-reproduce-the-score).
+
 [Project overview](../README.md)
